@@ -1,0 +1,13 @@
+# Install PyTorch for your CUDA platform separately.
+# These are dependency names, not a validated version lock.
+torch
+diffusers
+transformers
+accelerate
+sentencepiece
+protobuf
+safetensors
+Pillow
+numpy
+pandas
+tqdm
